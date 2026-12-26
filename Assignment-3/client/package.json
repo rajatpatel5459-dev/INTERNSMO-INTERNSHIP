@@ -1,0 +1,26 @@
+{
+  "name": "watchspace-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:vtt": "node --test src/utils/vttParser.test.js",
+    "test:playback-sync": "node test-playback-sync.mjs",
+    "benchmark:independent-playback": "node scripts/independent-playback-benchmark.mjs",
+    "benchmark:trivia-variation": "node scripts/independent-trivia-variation-benchmark.mjs",
+    "test:sync-performance": "node scripts/sync-performance-test.js"
+  },
+  "dependencies": {
+    "lucide-react": "^1.61.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "socket.io-client": "^4.8.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@vitejs/plugin-react": "^6.1.2",
+    "vite": "^8.3.5"
+  }
+}

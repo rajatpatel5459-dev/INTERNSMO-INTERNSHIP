@@ -1,0 +1,17 @@
+{
+  "movieId": "acceptance-orbit-signal",
+  "events": [
+    { "sourceId": "evt_orbit_plot_beacon", "timestampSeconds": 1, "type": "Plot", "content": "The orbital relay wakes and begins sending a repeating signal.", "metadata": { "tags": ["beacon", "opening", "plot"] } },
+    { "sourceId": "evt_orbit_trivia_pulse", "timestampSeconds": 2, "type": "Trivia", "content": "In this fictional story, the relay repeats its beacon every seven seconds.", "metadata": { "tags": ["relay", "signal", "period"] } },
+    { "sourceId": "evt_orbit_character_mira", "timestampSeconds": 4, "type": "Character", "content": "Mira Chen is the navigation officer who first notices the relay.", "metadata": { "characterName": "Mira Chen", "tags": ["navigator", "relay"] } },
+    { "sourceId": "evt_orbit_glossary_periapsis", "timestampSeconds": 6, "type": "Glossary", "content": "Periapsis is the point in an orbit that is closest to the body being orbited.", "metadata": { "term": "periapsis", "tags": ["orbit", "astronomy"] } },
+    { "sourceId": "evt_orbit_plot_message", "timestampSeconds": 7, "type": "Plot", "content": "Mira decodes a short message hidden between the relay pulses.", "metadata": { "tags": ["message", "decode", "plot"] } },
+    { "sourceId": "evt_orbit_trivia_checksum", "timestampSeconds": 8, "type": "Trivia", "content": "The crew checks the message checksum before opening its contents.", "metadata": { "tags": ["checksum", "message"] } },
+    { "sourceId": "evt_orbit_variation_reply", "timestampSeconds": 10, "type": "Variation Point", "content": "Choose the subtitle phrasing for Mira's reply.", "metadata": { "variationOptions": [{ "id": "original", "label": "Original wording" }, { "id": "english-clear", "label": "Clear English phrasing", "assetType": "subtitle", "subtitleUrl": "/uploads/subtitles/a11ce001-2026.vtt", "language": "en" }, { "id": "hindi", "label": "Hindi phrasing", "assetType": "subtitle", "subtitleUrl": "/uploads/subtitles/a11ce002-2026.vtt", "language": "hi" }], "tags": ["subtitle", "group-vote"] } },
+    { "sourceId": "evt_orbit_character_ivo", "timestampSeconds": 12, "type": "Character", "content": "Ivo Reyes is the communications engineer who checks the relay response.", "metadata": { "characterName": "Ivo Reyes", "tags": ["communications", "relay"] } },
+    { "sourceId": "evt_orbit_plot_decision", "timestampSeconds": 14, "type": "Plot", "content": "The crew votes to answer the message without transmitting its location.", "metadata": { "tags": ["decision", "reply", "plot"] } },
+    { "sourceId": "evt_orbit_trivia_delay", "timestampSeconds": 16, "type": "Trivia", "content": "The crew waits one full relay cycle to confirm that no second message follows.", "metadata": { "tags": ["relay", "wait", "confirmation"] } },
+    { "sourceId": "evt_orbit_plot_reply", "timestampSeconds": 18, "type": "Plot", "content": "A single reply pulse leaves the ship while its navigation beacon stays dark.", "metadata": { "tags": ["reply", "ending", "plot"] } },
+    { "sourceId": "evt_orbit_trivia_end", "timestampSeconds": 19, "type": "Trivia", "content": "The ending intentionally leaves the sender of the signal unidentified.", "metadata": { "tags": ["ending", "mystery"] } }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "source": "synthetic authored training interactions and held-out preference judgments",
+  "k": 5,
+  "evaluationOnlyCandidates": [
+    {
+      "slug": "acceptance-velvet-comet",
+      "title": "The Velvet Comet",
+      "genres": ["Horror", "Thriller"],
+      "rating": 9.8
+    },
+    {
+      "slug": "acceptance-river-of-glass",
+      "title": "River of Glass",
+      "genres": ["Documentary", "History"],
+      "rating": 9.6
+    }
+  ],
+  "trainingInteractions": [
+    {
+      "userId": "persona-orbit",
+      "titleId": "acceptance-orbit-signal",
+      "watchedSeconds": 20,
+      "completed": true,
+      "rating": 5,
+      "genresWatched": ["Science Fiction", "Mystery"],
+      "coWatchedWith": ["peer-orbit"]
+    },
+    {
+      "userId": "peer-orbit",
+      "titleId": "acceptance-tide-of-tomorrow",
+      "watchedSeconds": 2400,
+      "completed": false,
+      "rating": 5,
+      "genresWatched": ["Science Fiction", "Adventure"],
+      "coWatchedWith": []
+    },
+    {
+      "userId": "persona-orchard",
+      "titleId": "acceptance-quiet-orchard",
+      "watchedSeconds": 4200,
+      "completed": true,
+      "rating": 5,
+      "genresWatched": ["Drama", "Adventure"],
+      "coWatchedWith": ["peer-orchard"]
+    },
+    {
+      "userId": "peer-orchard",
+      "titleId": "acceptance-lanterns-after-rain",
+      "watchedSeconds": 3600,
+      "completed": false,
+      "rating": 5,
+      "genresWatched": ["Drama", "Romance"],
+      "coWatchedWith": []
+    },
+    {
+      "userId": "persona-current",
+      "titleId": "acceptance-glass-current",
+      "watchedSeconds": 3600,
+      "completed": true,
+      "rating": 4,
+      "genresWatched": ["Mystery", "Adventure"],
+      "coWatchedWith": ["peer-current"]
+    },
+    {
+      "userId": "peer-current",
+      "titleId": "acceptance-tide-of-tomorrow",
+      "watchedSeconds": 2700,
+      "completed": false,
+      "rating": 4,
+      "genresWatched": ["Science Fiction", "Adventure"],
+      "coWatchedWith": []
+    }
+  ],
+  "heldOutJudgments": [
+    {
+      "userId": "persona-orbit",
+      "relevantMovieSlugs": [
+        "acceptance-paper-constellations",
+        "acceptance-glass-current",
+        "acceptance-tide-of-tomorrow"
+      ],
+      "rationale": "The held-out profile prefers speculative mysteries; relevance was authored from the title synopses, not recommendation output."
+    },
+    {
+      "userId": "persona-orchard",
+      "relevantMovieSlugs": [
+        "acceptance-paper-constellations",
+        "acceptance-glass-current",
+        "acceptance-lanterns-after-rain",
+        "acceptance-tide-of-tomorrow"
+      ],
+      "rationale": "The held-out profile prefers human-centered drama or adventure; relevance was authored from the title synopses, not recommendation output."
+    },
+    {
+      "userId": "persona-current",
+      "relevantMovieSlugs": [
+        "acceptance-orbit-signal",
+        "acceptance-quiet-orchard",
+        "acceptance-tide-of-tomorrow"
+      ],
+      "rationale": "The held-out profile prefers mysteries or adventure stories; relevance was authored from the title synopses, not recommendation output."
+    }
+  ]
+}

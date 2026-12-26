@@ -1,0 +1,115 @@
+{
+  "primaryTitleSlug": "acceptance-orbit-signal",
+  "titles": [
+    {
+      "slug": "acceptance-orbit-signal",
+      "title": "Orbit Signal",
+      "year": "2026",
+      "genres": ["Science Fiction", "Mystery"],
+      "duration": "20 seconds",
+      "durationSeconds": 20,
+      "rating": 8.4,
+      "votes": "acceptance fixture",
+      "director": "WatchSpace Test Studio",
+      "cast": ["Mira Chen", "Ivo Reyes"],
+      "description": "An original short test story: an orbital crew receives a signal from an abandoned relay and decides whether to answer.",
+      "poster": "/acceptance-media/acceptance-cover.svg",
+      "backdrop": "/acceptance-media/acceptance-cover.svg",
+      "category": "Acceptance Test",
+      "videoAssetUrl": "/acceptance-media/acceptance-orbit.webm"
+    },
+    {
+      "slug": "acceptance-quiet-orchard",
+      "title": "The Quiet Orchard",
+      "year": "2026",
+      "genres": ["Drama", "Adventure"],
+      "duration": "Feature",
+      "durationSeconds": 5400,
+      "rating": 7.8,
+      "description": "An original recommendation fixture about neighbors restoring an abandoned community orchard.",
+      "poster": "/acceptance-media/acceptance-cover.svg",
+      "backdrop": "/acceptance-media/acceptance-cover.svg",
+      "category": "Acceptance Test"
+    },
+    {
+      "slug": "acceptance-paper-constellations",
+      "title": "Paper Constellations",
+      "year": "2026",
+      "genres": ["Science Fiction", "Drama"],
+      "duration": "Feature",
+      "durationSeconds": 5400,
+      "rating": 7.7,
+      "description": "An original recommendation fixture about a cartographer mapping a changing night sky.",
+      "poster": "/acceptance-media/acceptance-cover.svg",
+      "backdrop": "/acceptance-media/acceptance-cover.svg",
+      "category": "Acceptance Test"
+    },
+    {
+      "slug": "acceptance-glass-current",
+      "title": "The Glass Current",
+      "year": "2026",
+      "genres": ["Mystery", "Adventure"],
+      "duration": "Feature",
+      "durationSeconds": 5400,
+      "rating": 7.9,
+      "description": "An original recommendation fixture about an archivist investigating a vanished river map.",
+      "poster": "/acceptance-media/acceptance-cover.svg",
+      "backdrop": "/acceptance-media/acceptance-cover.svg",
+      "category": "Acceptance Test"
+    },
+    {
+      "slug": "acceptance-lanterns-after-rain",
+      "title": "Lanterns After Rain",
+      "year": "2026",
+      "genres": ["Drama", "Romance"],
+      "duration": "Feature",
+      "durationSeconds": 5400,
+      "rating": 7.6,
+      "description": "An original recommendation fixture about two friends rebuilding a storm-damaged theater.",
+      "poster": "/acceptance-media/acceptance-cover.svg",
+      "backdrop": "/acceptance-media/acceptance-cover.svg",
+      "category": "Acceptance Test"
+    },
+    {
+      "slug": "acceptance-tide-of-tomorrow",
+      "title": "Tide of Tomorrow",
+      "year": "2026",
+      "genres": ["Science Fiction", "Adventure"],
+      "duration": "Feature",
+      "durationSeconds": 5400,
+      "rating": 8.0,
+      "description": "An original recommendation fixture about a coastal research team forecasting a mysterious tidal pulse.",
+      "poster": "/acceptance-media/acceptance-cover.svg",
+      "backdrop": "/acceptance-media/acceptance-cover.svg",
+      "category": "Acceptance Test"
+    }
+  ],
+  "users": [
+    {
+      "key": "host",
+      "name": "Acceptance Host",
+      "email": "acceptance-host@example.com",
+      "role": "host",
+      "passwordEnv": "ACCEPTANCE_HOST_PASSWORD"
+    },
+    {
+      "key": "viewer",
+      "name": "Acceptance Viewer",
+      "email": "acceptance-viewer@example.com",
+      "role": "viewer",
+      "passwordEnv": "ACCEPTANCE_VIEWER_PASSWORD"
+    },
+    {
+      "key": "admin",
+      "name": "Acceptance Admin",
+      "email": "acceptance-admin@example.com",
+      "role": "admin",
+      "passwordEnv": "ACCEPTANCE_ADMIN_PASSWORD"
+    }
+  ],
+  "room": {
+    "code": "ORBIT1",
+    "title": "Orbit Signal Acceptance Room",
+    "maxParticipants": 6
+  }
+}
